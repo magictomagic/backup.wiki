@@ -29,6 +29,9 @@ cd xxx
 python3 install.py --all
 ```
 
+#### questions
+curl permission denied in snap but work in apt
+
 ## To sugar it
 
 ```bash
