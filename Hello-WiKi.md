@@ -10,7 +10,22 @@ git config --global credential.helper /usr/share/doc/git/contrib/credential/libs
 ```
 
 ### Configure Rime input method
+```bash
+sudo apt install ibus-rime
+sudo apt install librime-data-double-pinyin
 
+# choose ibus in setting, restart
+
+vim ~/.config/ibus/rime/build/default.yaml
+
+# add `- schema: double_pinyin` in `schema_list:`
+
+ibus-daemon -drx # or tap 配置
+
+configure files in ~/.config/ibus/rime/
+```
+### Vim configure
+gvim: `sudo apt install vim-gtk3`
 #### deprecated Sync vim configuration
 ```bash
 git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
@@ -32,7 +47,27 @@ python3 install.py --all
 #### questions
 curl permission denied in snap but work in apt
 
-## To sugar it
+
+### deprecated
+#### fcitx, ziranma
+```bash
+# use snap
+sudo snap refresh
+sudo snap refresh xxx
+snap find xxx
+snap list
+sudo snap install xxx
+sudo snap remove xxx
+
+# Install ziranma
+sudo apt install fcitx-bin
+sudo apt-get install  fcitx-table-ziranma
+# restart
+# setting -> Region & Language -> Manage Installed Languagea -> Keyboard input method system -> choose fcitx -> install/Remove Languages -> Chinese
+# restart
+# Fcitx configuration -> Input Method -> + and search for Ziranma
+```
+#### To sugar it
 
 ```bash
 nohup typora . >/dev/null 2>&1 &
